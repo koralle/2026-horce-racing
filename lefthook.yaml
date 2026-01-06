@@ -1,0 +1,30 @@
+pre-commit:
+  parallel: true
+  jobs:
+    - name: Format
+      glob:
+        # JavaScript
+        - "**/*.js"
+        - "**/*.mjs"
+        - "**/*.cjs"
+
+        # TypeScript
+        - "**/*.ts"
+        - "**/*.mts"
+        - "**/*.cts"
+
+        # Markdown
+        - "**/*.md"
+
+        # JSON
+        - "**/*.json"
+        - "**/*.jsonc"
+
+        # YAML
+        - "**/*.yaml"
+
+        # TOML
+        - "**/*.toml"
+      run: |
+        bun oxfmt {staged_files}
+      stage_fixed: true

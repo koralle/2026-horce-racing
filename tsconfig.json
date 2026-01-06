@@ -1,0 +1,12 @@
+{
+  "extends": "@tsconfig/strictest/tsconfig.json",
+  "compilerOptions": {
+    // Environment setup & latest features
+    "lib": ["esnext"],
+    "target": "esnext",
+    "module": "preserve",
+    "moduleResolution": "bundler",
+
+    "noEmit": true
+  }
+}
