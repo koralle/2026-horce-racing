@@ -1,0 +1,23 @@
+{
+  "$schema": "https://raw.githubusercontent.com/google-gemini/gemini-cli/main/schemas/settings.schema.json",
+  "general": {
+    "vimMode": true
+  },
+  "ui": {
+    "hideWindowTitle": true,
+    "hideTips": true,
+    "hideBanner": true,
+    "showStatusInTitle": true,
+    "showMemoryUsage": true,
+    "showCitiations": true
+  },
+  "tools": {},
+  "mcp": {},
+  "security": {},
+  "advanced": {},
+  "hooks": {},
+  "mcpServers": {},
+  "experimental": {
+    "skills": true
+  }
+}
