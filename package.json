@@ -10,7 +10,7 @@
   "dependencies": {
     "@tsconfig/strictest": "2.0.8",
     "@typescript/native-preview": "7.0.0-dev.20251230.1",
-    "lefthook": "2.0.13",
+    "lefthook": "2.1.4",
     "oxfmt": "0.21.0"
   }
 }
